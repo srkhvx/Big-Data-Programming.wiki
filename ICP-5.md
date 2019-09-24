@@ -24,6 +24,7 @@ db1 is the name of the database.
 In order to visualize the databases use the following command.
 
 ### show databases;
+![](https://user-images.githubusercontent.com/44099157/65454640-2e0b2680-de0b-11e9-8a13-b4c5aa5597c9.JPG)
 
 The screenshot below shows how to make an SQL table.
 IMAGE
