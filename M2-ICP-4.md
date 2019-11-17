@@ -10,11 +10,10 @@ Both of these streaming helps to acquire and process the data quickly. Spark/Pys
 
 ## **Tasks**
 
-1. In this ICP we had two tasks. The first task was to make to do the processing through textfile stream. The code will take one input file and makes the random copies of it and at the same time it will run the word count problem on each file.
+1. In this ICP we had two tasks.
+__Task1: Make the processing through text file stream. The code will take one input file and makes the random copies of it and at the same time it will run the word count problem on each file.
 
-2. In the second task we had to make a server and send a text file through the server and perform the word count operation on it.
-
-3. In the bonus question we had to count the characters of the file through socket streaming.
+__Task2: We had to make a server and send a text file through the server and perform the word count operation on it.
 
 ### **First Task**
 
